@@ -1,0 +1,25 @@
+{
+    "chart_title": "Average Daily Study Hours by Student Year",
+    "data_points": [
+        {
+            "label": "Freshman",
+            "value": 5.2
+        },
+        {
+            "label": "Sophomore",
+            "value": 6.1
+        },
+        {
+            "label": "Junior",
+            "value": 7.4
+        },
+        {
+            "label": "Senior",
+            "value": 6.8
+        },
+        {
+            "label": "Graduate",
+            "value": 8.3
+        }
+    ]
+}
